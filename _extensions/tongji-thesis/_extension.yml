@@ -10,8 +10,8 @@ contributes:
         - text: |
             \usepackage{tongjiutils}
       documentclass: tongjithesis
+      classoption: degree=doctor
       template-partials:
-        - partials/doc-class.tex
         - partials/before-body.tex
         - partials/after-body.tex
       format-resources:

@@ -29,7 +29,6 @@ format:
 
 ## Options
 
-- `degree`: Degree, `master` or `doctor`, by default `doctor`
 - `title`: 中文标题
 - `headingtitle`: 中文页眉标题
 - `abstract`: 中文摘要

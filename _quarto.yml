@@ -44,7 +44,7 @@ format:
     keep-tex: true
     output-file: tongji-thesis
 
-    degree: doctor
+    classoption: degree=doctor
     title: 中文标题
     etitle: English title
     headingtitle: 中文页眉标题
