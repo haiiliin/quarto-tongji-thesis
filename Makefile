@@ -22,7 +22,7 @@ release-%:
 
 # make diff previous=<previous release> current=<current release>
 diff:
-	cd releases/$(current) && latexdiff --graphics-markup=both --math-markup=whole --config SCALEDELGRAPHICS=1 ../$(previous)/$(project).tex $(project).tex > $(project)-diff-$(previous)-$(current).tex
+	cd releases/$(current) && latexdiff --math-markup=whole ../$(previous)/$(project).tex $(project).tex > $(project)-diff-$(previous)-$(current).tex
 	mkdir -p releases/$(current)/temp/
 	mkdir -p releases/$(current)/temp/figures/
 	cp releases/$(current)/*.* releases/$(current)/temp/ || true
