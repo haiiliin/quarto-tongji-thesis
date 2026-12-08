@@ -6,9 +6,6 @@ contributes:
   formats:
     pdf:
       toc: false
-      include-in-header:
-        - text: |
-            \usepackage{tongjiutils}
       documentclass: tongjithesis
       classoption: degree=doctor
       template-partials:
@@ -19,4 +16,9 @@ contributes:
         - tongjithesis.cls
         - tongjiutils.sty
         - tongji-whole-logo.pdf
+      include-in-header:
+        - text: |
+            \usepackage{tongjiutils}
+            \usepackage{bookmark}
+            \bookmarksetup{open, openlevel=0}
       cite-method: biblatex
