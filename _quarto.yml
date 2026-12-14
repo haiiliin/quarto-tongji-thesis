@@ -46,8 +46,8 @@ format:
 
     classoption: degree=doctor
     title: 中文标题
-    etitle: English title
     headingtitle: 中文页眉标题
+    etitle: English title
 
     author: 中文作者
     eauthor: English author
@@ -55,31 +55,31 @@ format:
 
     abstract: |
       中文摘要。
-    eabstract: |
-      Abstract.
-
     keywords:
       - 中文关键词1
       - 中文关键词2
+
+    eabstract: |
+      Abstract.
     ekeywords:
       - English keyword 1
       - English keyword 1
 
-    emajorfirst: English major first
     cmajorfirst: 一级专业
-    emajorsecond: English major second
     cmajorsecond: 二级专业
+    emajorfirst: English major first
+    emajorsecond: English major second
 
-    edepartment: English department
     cdepartment: 院系
+    edepartment: English department
 
-    esupervisor: English supervisor
     csupervisor: 导师
-    eassosupervisor: English associate supervisor
     cassosupervisor: 副导师
+    esupervisor: English supervisor
+    eassosupervisor: English associate supervisor
 
-    efunds: English funds
     cfunds: 基金
+    efunds: English funds
 
     denotation: |
       \begin{denotation}
