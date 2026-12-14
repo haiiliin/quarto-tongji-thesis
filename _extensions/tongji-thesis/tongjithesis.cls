@@ -825,7 +825,7 @@
       {
         \sanhao[1.5] 
         \begin{center}
-          \begin{tabular}{lp{6cm}} 
+          \begin{tabular}{lp{7cm}} 
             Candidate :         & \tongji@eauthor       \\
             Student Number :    & \tongji@studentnumber \\
             School/Department : & \tongji@edepartment   \\
