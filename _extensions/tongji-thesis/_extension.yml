@@ -7,7 +7,9 @@ contributes:
     pdf:
       toc: false
       documentclass: tongjithesis
-      classoption: degree=doctor
+      classoption:
+        - degree=doctor
+        - bibtype=authoryear
       template-partials:
         - partials/before-body.tex
         - partials/after-body.tex
