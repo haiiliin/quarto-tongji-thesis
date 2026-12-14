@@ -22,7 +22,6 @@ book:
 bibliography: bibliography.bib
 
 # Language settings
-lang: zh
 reference-section-title: 参考文献
 crossref:
   fig-title: 图
@@ -33,12 +32,14 @@ crossref:
 
 format:
   html:
+    lang: zh
     theme: cosmo
     toc: true
     code-fold: true
     appendix-cite-as: display
     link-external-newwindow: true
   docx:
+    lang: zh
     output-file: tongji-thesis
   tongji-thesis-pdf:
     pdf-engine: xelatex
