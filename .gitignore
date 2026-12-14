@@ -42,6 +42,7 @@
 *.spl
 *.otf
 *.ttf
+*.xdv
 *.xml
 
 /releases/*/*.aux
