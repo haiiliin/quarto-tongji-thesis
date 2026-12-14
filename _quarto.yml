@@ -41,7 +41,9 @@ format:
   docx:
     output-file: tongji-thesis
   tongji-thesis-pdf:
+    pdf-engine: xelatex
     keep-tex: true
+    latex-clean: true
     output-file: tongji-thesis
 
     classoption: degree=doctor
