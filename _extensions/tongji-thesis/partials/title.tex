@@ -1,0 +1,86 @@
+\makeatletter
+\renewcommand{\tongji@first@titlepage}{
+  \vspace*{0.3cm}
+  \begin{center}
+    \includegraphics[width=10cm]{tongji-whole-logo.pdf}
+    \par\vspace{0.5cm}
+    {\erhao[1]{\bfseries\CJKfamily{zhli}\tongji@capply}\par}
+    \iftongji@academic
+      \par\vspace{0.4cm}
+      {\sanhao[1]{\bfseries\CJKfamily{zhli}（学术学位）}\par}
+    \else
+      \iftongji@profession
+        \par\vspace{0.4cm}
+        {\sanhao[1]{\bfseries\CJKfamily{zhli}（专业学位）}\par}
+      \else
+        \iftongji@equaleducation
+          \par\vspace{0.4cm}
+          {\sanhao[1.5]{\bfseries\CJKfamily{zhli}（同等学力专业型）}\par}
+        \fi
+      \fi
+    \fi
+    \par\vspace{1.6cm}
+    \parbox[t]{\textwidth}{\centering
+      \heiti\erhao[1.5]\bfseries\tongji@ctitle\par}
+  \end{center}
+  \vspace{2cm}
+  \noindent\hspace*{4.5em}%
+  {\fangsong\sanhao[1]%
+    \renewcommand{\arraystretch}{2}%
+    \begin{tabular}{@{}p{8em}@{\hspace{1em}}p{7cm}@{}}
+      \makebox[8em][s]{姓名：}       & \tongji@cauthor\\
+      \makebox[8em][s]{学号：}       & \tongji@studentnumber\\
+      \makebox[8em][s]{学院：}       & \tongji@cdepartment\\
+      \makebox[8em][s]{学科门类：}   & \tongji@cmajorcategory\\
+      \makebox[8em][s]{一级学科：}   & \tongji@cmajorfirst\\
+      \makebox[8em][s]{二级学科：}   & \tongji@cmajorsecond\\
+      \makebox[8em][s]{研究方向：}   & \tongji@cmajorfield\\
+      \makebox[8em][s]{指导教师：}   & \tongji@csupervisor
+        \ifx\tongji@cassosupervisor\@empty\else、\tongji@cassosupervisor\fi\\
+      \makebox[8em][s]{联合培养单位：} & \tongji@cjointdepartment
+    \end{tabular}%
+  }
+  \vfill
+  \begin{center}
+    {\songti\sanhao[1]\tongji@cdate}
+  \end{center}
+}
+
+\renewcommand{\engcover}{
+  \vspace*{0.3cm}
+  \begin{center}
+    \includegraphics[width=10cm]{tongji-whole-logo.pdf}
+    \par\vspace{0.4cm}
+    {\sihao[1]%
+      A \iftongji@master thesis \else dissertation \fi submitted to\\
+      Tongji University in partial fulfillment of the requirements for\\
+      the degree of \tongji@edegree\par}
+    \par\vspace{0.8cm}
+    \parbox[t]{\textwidth}{\centering
+      \xiaoer[1.5]\bfseries\sffamily\tongji@etitle\par}
+  \end{center}
+  \vspace{2cm}
+  \noindent\hspace*{4.5em}%
+  {\sanhao[1]%
+    \renewcommand{\arraystretch}{2}%
+    \hyphenpenalty=10000
+    \exhyphenpenalty=10000
+    \begin{tabular}{@{}l@{\hspace{1cm}}>{\raggedright\arraybackslash}p{7cm}@{}}
+      Candidate:                  & \tongji@eauthor\\
+      Student Number:             & \tongji@studentnumber\\
+      School/Department:          & \tongji@edepartment\\
+      Categories:                 & \tongji@emajorcategory\\
+      First-level Discipline:     & \tongji@emajorfirst\\
+      Second-level Discipline:    & \tongji@emajorsecond\\
+      Research Fields:            & \tongji@emajorfield\\
+      Supervisor:                 & \tongji@esupervisor\\
+      Associate Supervisor:       & \tongji@eassosupervisor\\
+      Joint Training Institution: & \tongji@ejointdepartment
+    \end{tabular}%
+  }
+  \vfill
+  \begin{center}
+    {\sanhao[1]\tongji@edate}
+  \end{center}
+}
+\makeatother
