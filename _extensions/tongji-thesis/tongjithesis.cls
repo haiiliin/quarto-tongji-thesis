@@ -635,7 +635,9 @@
 \tongji@def@term{edegree}
 % 院系中英文名称。
 \tongji@def@term{cdepartment}
+\tongji@def@term{cjointdepartment}
 \tongji@def@term{edepartment}
+\tongji@def@term{ejointdepartment}
 % 学位中英文名称。
 \tongji@def@term{cmajor}
 \tongji@def@term{emajor}
@@ -644,10 +646,14 @@
 \tongji@def@term{edate}
 % 为了兼容老版本同济模板的封面定义,仍然使用majorfirst，majorsecond
 % 这里majorfirst表示学科门类如工学、理学，majorsecond表示一级学科或二级学科。
+\tongji@def@term{cmajorcategory}
 \tongji@def@term{cmajorfirst}
 \tongji@def@term{cmajorsecond}
+\tongji@def@term{cmajorfield}
+\tongji@def@term{emajorcategory}
 \tongji@def@term{emajorfirst}
 \tongji@def@term{emajorsecond}
+\tongji@def@term{emajorfield}
 % 定义基金支持
 \tongji@def@term{cfunds}
 \tongji@def@term{efunds}

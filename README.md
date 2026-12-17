@@ -35,9 +35,12 @@ format:
 - `keywords`: 中文关键词
 - `author`: 中文作者
 - `studentnumber`: 学号
+- `cmajorcategory`: 专业类别
 - `cmajorfirst`: 一级专业
 - `cmajorsecond`: 二级专业
+- `cmajorfield`: 研究方向
 - `cdepartment`: 院系
+- `cjointdepartment`: 联合培养单位
 - `csupervisor`: 导师
 - `cassosupervisor`: 副导师
 - `cfunds`: 基金
@@ -45,9 +48,12 @@ format:
 - `eauthor`: English author
 - `eabstract`: English abstract
 - `ekeywords`: English keywords
+- `emajorcategory`: English major category
 - `emajorfirst`: English major first
 - `emajorsecond`: English major second
+- `emajorfield`: English major field
 - `edepartment`: English department
+- `ejointdepartment`: English joint department
 - `esupervisor`: English supervisor
 - `eassosupervisor`: English associate supervisor
 - `efunds`: English funds

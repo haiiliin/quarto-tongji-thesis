@@ -68,13 +68,19 @@ format:
       - English keyword 1
       - English keyword 1
 
+    cmajorcategory: 专业类别
     cmajorfirst: 一级专业
     cmajorsecond: 二级专业
+    cmajorfield: 研究方向
+    emajorcategory: English major category
     emajorfirst: English major first
     emajorsecond: English major second
+    emajorfield: English major field
 
     cdepartment: 院系
+    cjointdepartment: 联合培养单位
     edepartment: English department
+    ejointdepartment: English joint department
 
     csupervisor: 导师
     cassosupervisor: 副导师
