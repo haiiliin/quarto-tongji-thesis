@@ -1,4 +1,8 @@
 \makeatletter
+
+\def\titlewidth{$if(titlewidth)$$titlewidth$$else$\textwidth$endif$}
+\def\etitlewidth{$if(etitlewidth)$$etitlewidth$$else$\textwidth$endif$}
+
 \renewcommand{\tongji@first@titlepage}{
   \vspace*{0.3cm}
   \begin{center}
@@ -20,7 +24,7 @@
       \fi
     \fi
     \par\vspace{1.6cm}
-    \parbox[t]{\textwidth}{\centering
+    \parbox[t]{\titlewidth}{\centering
       \heiti\erhao[1.5]\bfseries\tongji@ctitle\par}
   \end{center}
   \vspace{2cm}
@@ -56,7 +60,7 @@
       Tongji University in partial fulfillment of the requirements for\\
       the degree of \tongji@edegree\par}
     \par\vspace{0.8cm}
-    \parbox[t]{\textwidth}{\centering
+    \parbox[t]{\etitlewidth}{\centering
       \xiaoer[1.5]\bfseries\sffamily\tongji@etitle\par}
   \end{center}
   \vspace{2cm}

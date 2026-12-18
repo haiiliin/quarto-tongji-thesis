@@ -30,6 +30,7 @@ format:
 ## Options
 
 - `title`: 中文标题
+- `titlewidth`: 中文标题宽度，默认 `\textwidth`
 - `headingtitle`: 中文页眉标题
 - `abstract`: 中文摘要
 - `keywords`: 中文关键词
@@ -45,6 +46,7 @@ format:
 - `cassosupervisor`: 副导师
 - `cfunds`: 基金
 - `etitle`: English title
+- `etitlewidth`: 英文标题宽度，默认 `\textwidth`
 - `eauthor`: English author
 - `eabstract`: English abstract
 - `ekeywords`: English keywords
