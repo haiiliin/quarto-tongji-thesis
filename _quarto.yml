@@ -48,8 +48,8 @@ format:
     output-file: tongji-thesis
 
     classoption: degree=doctor
-    title: 中文标题
-    headingtitle: 中文页眉标题
+    title: "{{< meta book.title >}}"
+    headingtitle: "{{< meta book.title >}}"
     etitle: English title
 
     author: 中文作者
