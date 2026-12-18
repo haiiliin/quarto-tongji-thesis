@@ -38,9 +38,11 @@ format:
     code-fold: true
     appendix-cite-as: display
     link-external-newwindow: true
+    csl: styles/china-national-standard-gb-t-7714-2015-author-date.csl
   docx:
     lang: zh
     output-file: tongji-thesis
+    csl: styles/china-national-standard-gb-t-7714-2015-author-date.csl
   tongji-thesis-pdf:
     pdf-engine: xelatex
     keep-tex: true
