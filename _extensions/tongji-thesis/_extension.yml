@@ -25,4 +25,13 @@ contributes:
             \usepackage{tongjiutils}
             \usepackage{bookmark}
             \bookmarksetup{open, openlevel=0}
+
+            \usepackage{iftex}
+            \ifpdftex
+              \usepackage{bm}
+              \AtBeginDocument{\let\boldsymbol\bm}
+            \else
+              \usepackage{unicode-math}
+              \AtBeginDocument{\let\boldsymbol\symbfit}
+            \fi
       cite-method: biblatex
