@@ -11,7 +11,7 @@ contributes:
       documentclass: tongjithesis
       classoption:
         - degree=doctor
-        - bibtype=authoryear
+        - bibtype=numeric
       template-partials:
         - partials/title.tex
         - partials/before-body.tex
