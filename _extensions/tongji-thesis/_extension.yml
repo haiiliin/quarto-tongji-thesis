@@ -7,6 +7,7 @@ contributes:
     pdf:
       toc: false
       indent: true
+      colorlinks: false
       documentclass: tongjithesis
       classoption:
         - degree=doctor
