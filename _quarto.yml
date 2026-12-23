@@ -93,10 +93,5 @@ format:
     cfunds: 基金
     efunds: English funds
 
-    denotation: |
-      \begin{denotation}
-        \item[ABBR] Full description
-      \end{denotation}
-
     acknowledgement: 致谢
     resume: 简历
