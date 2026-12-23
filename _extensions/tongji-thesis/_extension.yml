@@ -35,4 +35,12 @@ contributes:
               \usepackage{unicode-math}
               \AtBeginDocument{\let\boldsymbol\symbfit}
             \fi
+
+            % Set the localization strings for  "and" and "et al." in citations
+            \DefineBibliographyStrings{english}{
+              andincite = {和},
+              andincitecn = {和},
+              andothersincite = {等},
+              andothersincitecn = {等},
+            }
       cite-method: biblatex
