@@ -50,7 +50,6 @@ format:
     latex-clean: true
     output-file: tongji-thesis
 
-    classoption: degree=doctor
     title: "{{< meta book.title >}}"
     headingtitle: "{{< meta book.title >}}"
     etitle: English title
