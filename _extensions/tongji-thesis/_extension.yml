@@ -9,9 +9,7 @@ contributes:
       indent: true
       colorlinks: false
       documentclass: tongjithesis
-      classoption:
-        - degree=doctor
-        - bibtype=numeric
+      classoption: degree=doctor
       template-partials:
         - partials/title.tex
         - partials/before-body.tex
@@ -43,4 +41,34 @@ contributes:
               andothersincite = {等},
               andothersincitecn = {等},
             }
+
+            % Reference adjustments
+            \let\inlinecite\parencite
+            \renewcommand{\bibfont}{\zihao{5}\songti}
+            % \setlength{\bibitemsep}{0ex}
+            \setlength{\bibnamesep}{0ex}
+            \setlength{\bibinitsep}{0ex}
+
+            % Solve the problem of the header of the reference page when there are appendices
+            \newcommand\printTJbibliography{\printbibliography[heading=bibintoc]\clearpage}
       cite-method: biblatex
+      biblio-style: gb7714-2015
+      biblatexoptions:
+        - autocite=plain
+        - backend=biber
+        - doi=false
+        - gbpub=false
+        - gbtitlelink=true
+        - isbn=false
+        - "`sortlocale=zh__pinyin`{=latex}"
+        - url=false
+      # biblio-style: gb7714-2015ay
+      # biblatexoptions:
+      #   - backend=biber
+      #   - doi=false
+      #   - gbcitelabel=parensqj
+      #   - gbpub=false
+      #   - gbtitlelink=true
+      #   - isbn=false
+      #   - "`sortlocale=zh__pinyin`{=latex}"
+      #   - url=false
