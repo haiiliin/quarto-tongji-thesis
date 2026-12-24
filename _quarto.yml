@@ -17,6 +17,7 @@ book:
   chapters:
     - index.qmd
     - chapters/chapter-1.qmd
+    - references.qmd
 
 # Bibliography
 bibliography: bibliography.bib
