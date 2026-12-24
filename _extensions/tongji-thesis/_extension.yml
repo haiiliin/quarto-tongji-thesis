@@ -52,23 +52,15 @@ contributes:
             % Solve the problem of the header of the reference page when there are appendices
             \newcommand\printTJbibliography{\printbibliography[heading=bibintoc]\clearpage}
       cite-method: biblatex
-      biblio-style: gb7714-2015
-      biblatexoptions:
-        - autocite=plain
-        - backend=biber
-        - doi=false
-        - gbpub=false
-        - gbtitlelink=true
-        - isbn=false
-        - "`sortlocale=zh__pinyin`{=latex}"
-        - url=false
-      # biblio-style: gb7714-2015ay
-      # biblatexoptions:
-      #   - backend=biber
-      #   - doi=false
-      #   - gbcitelabel=parensqj
-      #   - gbpub=false
-      #   - gbtitlelink=true
-      #   - isbn=false
-      #   - "`sortlocale=zh__pinyin`{=latex}"
-      #   - url=false
+      biblio-style: gb7714-2015  # or gb7714-2015ay
+      variables:  # to prevent underscores _ be escaped as \_
+        biblatexoptions:
+          - autocite=plain
+          - backend=biber
+          - doi=false
+          # - gbcitelabel=parensqj  # for gb7714-2015ay only
+          - gbpub=false
+          - gbtitlelink=true
+          - isbn=false
+          - sortlocale=zh__pinyin
+          - url=false
