@@ -1,0 +1,32 @@
+[
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "中文标题",
+    "section": "",
+    "text": "1 引言\n引言.\n这是一个引用： Cameron 等 (2013).\n\n\n\n\n参考文献\n\n\nCAMERON A C, TRIVEDI P K, 2013. Regression Analysis of Count Data[M]. 2nd 版. Cambridge: Cambridge University Press.\n\n\n\n\n 回到顶部",
+    "crumbs": [
+      "<span class='chapter-number'>1</span>  <span class='chapter-title'>引言</span>"
+    ]
+  },
+  {
+    "objectID": "chapters/chapter-2.html",
+    "href": "chapters/chapter-2.html",
+    "title": "2  第二章",
+    "section": "",
+    "text": "这是第二章的内容。\n\n\n\n 回到顶部",
+    "crumbs": [
+      "<span class='chapter-number'>2</span>  <span class='chapter-title'>第二章</span>"
+    ]
+  },
+  {
+    "objectID": "references.html",
+    "href": "references.html",
+    "title": "参考文献",
+    "section": "",
+    "text": "CAMERON A C, TRIVEDI P K, 2013. Regression Analysis of Count Data[M].\n2nd 版. Cambridge: Cambridge University Press.\n\n\n\n\n\n 回到顶部",
+    "crumbs": [
+      "参考文献"
+    ]
+  }
+]
