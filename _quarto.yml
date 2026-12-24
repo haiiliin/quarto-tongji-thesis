@@ -16,7 +16,7 @@ book:
     search: true
   chapters:
     - index.qmd
-    - chapters/chapter-1.qmd
+    - chapters/chapter-2.qmd
     - references.qmd
 
 # Bibliography

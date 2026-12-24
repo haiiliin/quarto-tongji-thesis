@@ -1,4 +1,4 @@
-# 引言 {#sec-intro .unnumbered}
+# 引言 {#sec-intro}
 
 引言.
 
