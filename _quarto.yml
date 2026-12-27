@@ -16,8 +16,11 @@ book:
     search: true
   chapters:
     - index.qmd
+    - chapters/chapter-1.qmd
     - chapters/chapter-2.qmd
     - references.qmd
+    - acknowledgement.qmd
+    - resume.qmd
 
 # Bibliography
 bibliography: bibliography.bib
@@ -51,6 +54,14 @@ format:
     latex-clean: true
     output-file: tongji-thesis
 
+    filters:
+      - latex-heading-environment
+      - latex-environment
+    commands:
+      - ckeywords
+      - ekeywords
+      - resumeitem
+
     title: "{{< meta book.title >}}"
     headingtitle: "{{< meta book.title >}}"
     etitle: English title
@@ -58,18 +69,6 @@ format:
     author: 中文作者
     eauthor: English author
     studentnumber: 2000000
-
-    abstract: |
-      中文摘要。
-    keywords:
-      - 中文关键词1
-      - 中文关键词2
-
-    eabstract: |
-      Abstract.
-    ekeywords:
-      - English keyword 1
-      - English keyword 1
 
     cmajorcategory: 专业类别
     cmajorfirst: 一级专业
@@ -92,6 +91,3 @@ format:
 
     cfunds: 基金
     efunds: English funds
-
-    acknowledgement: 致谢
-    resume: 简历

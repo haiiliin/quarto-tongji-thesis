@@ -66,39 +66,3 @@
   bibname=参考文献,
   indexname=索引,
 }
-
-% 定义中英文摘要和关键字
-\begin{cabstract}
-$abstract$
-\end{cabstract}
-
-\ckeywords{$for(keywords/allbutlast)$$keywords$； $endfor$
-  $for(keywords/last)$$keywords$$endfor$
-}
-
-\begin{eabstract}
-$eabstract$
-\end{eabstract}
-
-\ekeywords{$for(ekeywords/allbutlast)$$ekeywords$; $endfor$
-  $for(ekeywords/last)$$ekeywords$$endfor$
-}
-
-\makecover
-
-% 目录
-\tableofcontents
-
-% % 符号对照表
-$denotation$
-
-%%% 以下索引按需要选择
-% 插图索引
-\listoffigures
-% 表格索引
-\listoftables
-% 公式索引
-% \listofequations
-
-%%% 正文 
-\mainmatter

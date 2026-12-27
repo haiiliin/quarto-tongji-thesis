@@ -13,7 +13,6 @@ contributes:
       template-partials:
         - partials/title.tex
         - partials/before-body.tex
-        - partials/after-body.tex
       format-resources:
         - tongjithesis.cfg
         - tongjithesis.cls

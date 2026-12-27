@@ -32,8 +32,6 @@ format:
 - `title`: 中文标题
 - `titlewidth`: 中文标题宽度，默认 `\textwidth`
 - `headingtitle`: 中文页眉标题
-- `abstract`: 中文摘要
-- `keywords`: 中文关键词
 - `author`: 中文作者
 - `studentnumber`: 学号
 - `cmajorcategory`: 专业类别
@@ -48,8 +46,6 @@ format:
 - `etitle`: English title
 - `etitlewidth`: 英文标题宽度，默认 `\textwidth`
 - `eauthor`: English author
-- `eabstract`: English abstract
-- `ekeywords`: English keywords
 - `emajorcategory`: English major category
 - `emajorfirst`: English major first
 - `emajorsecond`: English major second
@@ -59,6 +55,3 @@ format:
 - `esupervisor`: English supervisor
 - `eassosupervisor`: English associate supervisor
 - `efunds`: English funds
-- `denotation`: List of notations in the `denotation` environment
-- `acknowledgement`: Acknowledgement
-- `resume`: Resume
