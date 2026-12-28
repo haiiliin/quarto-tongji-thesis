@@ -4,9 +4,11 @@
 
 [**个人简历：**]{.resumeitem}
 
-xxx，xxxx 年 xx 月 xx 日出生于xxx。`\newline`{=latex}
-xxxx 年 xx 月考入xxxx，xxxx 年 xx 月本科毕业并获得工学学士学位。`\newline`{=latex}
-xxxx 年 xx 月免试进入同济大学xxxx攻读博士学位至今。`\newline`{=latex}
+xxx，xxxx 年 xx 月 xx 日出生于xxx。
+
+xxxx 年 xx 月考入xxxx，xxxx 年 xx 月本科毕业并获得工学学士学位。
+
+xxxx 年 xx 月免试进入同济大学xxxx攻读博士学位至今。
 
 [**已发表论文：**]{.resumeitem}
 
